@@ -1,0 +1,12 @@
+/*
+!.gitignore
+!/README.md
+
+!/object_detection
+/object_detection/*
+!/object_detection/object_detection
+
+!/object_detection/object_detection/**
+!/object_detection/object_detection/**/
+
+object_detection/object_detection/__pycache__/
